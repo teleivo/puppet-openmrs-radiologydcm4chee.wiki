@@ -10,11 +10,11 @@ Go to [http://localhost:8080/openmrs/](http://localhost:8080/openmrs/) and press
 
 [[images/openmrs-installation-wizard/1.png]]
 
-## Step 1
+## Installation Type
 
 [[images/openmrs-installation-wizard/2.png]]
 
-## Database installation settings
+## Step 1
 
 [[images/openmrs-installation-wizard/3.png]]
 
