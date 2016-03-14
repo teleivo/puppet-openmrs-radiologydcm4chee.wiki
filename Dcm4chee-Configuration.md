@@ -1,0 +1,2 @@
+# Dcm4chee Configuration
+Follow all the steps exactly as shown in the images to configure the connection between the OpenMRS radiology module and dcm4chee and to setup the DICOM web viewer weasis in dcm4chee.
