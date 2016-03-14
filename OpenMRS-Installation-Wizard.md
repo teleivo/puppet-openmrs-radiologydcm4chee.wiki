@@ -10,24 +10,38 @@ Go to [http://localhost:8080/openmrs/](http://localhost:8080/openmrs/) and press
 
 [[images/openmrs-installation-wizard/1.png]]
 
-## Type of installation
+## Step 1
 
 [[images/openmrs-installation-wizard/2.png]]
 
-## Database connection settings
+## Database installation settings
 
 [[images/openmrs-installation-wizard/3.png]]
 
+## Step 2
 
-Step 1 of 5, Do you currently have an OpenMRS database installed that you would like to connect to? => No
-If no, what would you like to name this database? Database name => openmrs
-A user that has "CREATE DATABASE" privileges must be specified here...
-Username => openmrs
-Password => openmrs
-Step 2 of 5, Do you currently have a database user other than root that has read/write access to the openmrs database? => Yes
-If yes, specify the login user name and password for that database user
-Username => openmrs
-Password => openmrs
-Complete the remaining steps of the wizard
-Refer to openmrs-module-radiology on how to build and deploy the radiology module in OpenMRS.
+[[images/openmrs-installation-wizard/4.png]]
+
+## Step 3
+
+[[images/openmrs-installation-wizard/5.png]]
+
+## Step 4
+Altough you can pick whatever password you like, I suggest you choose the default admin password used by OpenMRS: **Admin123**
+
+[[images/openmrs-installation-wizard/6.png]]
+
+## Step 5
+
+[[images/openmrs-installation-wizard/7.png]]
+
+## Summary page
+Just click the next button
+
+[[images/openmrs-installation-wizard/8.png]]
+
+## Tasks to execute
+Now you just need to wait for the installation to finish
+
+[[images/openmrs-installation-wizard/9.png]]
 
