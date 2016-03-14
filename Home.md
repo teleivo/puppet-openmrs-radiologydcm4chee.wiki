@@ -2,5 +2,6 @@
 
 Please follow
 * [OpenMRS Installation Wizard](OpenMRS-Installation-Wizard)
+* [Dcm4chee Configuration](Dcm4chee-Configuration)
 
-to finish installation of OpenMRS.
+to finish installation of OpenMRS and dcm4chee.
