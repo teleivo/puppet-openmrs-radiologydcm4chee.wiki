@@ -1,11 +1,12 @@
 # OpenMRS Installation Wizard
-Follow these steps to finish the OpenMRS installation.
+Follow all the steps exactly as shown in the images to finish the OpenMRS installation.
 
 Whenever asked for username, password, database name enter: **openmrs**
+
 Which is the default used by this repository.
 
 ## Start
-Go to http://localhost:8080/openmrs/ and press the green button
+Go to [http://localhost:8080/openmrs/](http://localhost:8080/openmrs/) and press the green button
 
 [[images/openmrs-installation-wizard/1.png]]
 
@@ -14,6 +15,8 @@ Go to http://localhost:8080/openmrs/ and press the green button
 [[images/openmrs-installation-wizard/2.png]]
 
 ## Database connection settings
+
+[[images/openmrs-installation-wizard/3.png]]
 
 
 Step 1 of 5, Do you currently have an OpenMRS database installed that you would like to connect to? => No
