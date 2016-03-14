@@ -46,7 +46,7 @@ Now you just need to wait for the installation to finish
 [[images/openmrs-installation-wizard/9.png]]
 
 ## Login
-Once the wizard is done, you will be redirected to the login page where you login as the admin user you created in [Step 4](#Step-4).
+Once the wizard is done, you will be redirected to the login page where you login as the admin user you created in [Step 4](#step-4).
 
 [[images/openmrs-installation-wizard/login.png]]
 
